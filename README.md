@@ -2,7 +2,7 @@
 
 **Version 1.0.0. Local packaging and verification complete.**
 
-Public release on GitHub and Zenodo is pending confirmation of the copyright holder and authorization to use the MIT license.
+The original analysis code is licensed under the MIT License. Third-party datasets and gene sets remain subject to their respective terms of use.
 
 This package recreates the two-cohort clinical statistics, the four-program exploratory transcriptomic results, and the publication figures. It uses a fresh working directory and leaves the source inputs untouched. All inputs and patient-level outputs should be handled separately under the applicable data terms. The package contains code, documentation, input fingerprints and aggregate verification benchmarks.
 
@@ -49,6 +49,6 @@ Consult schema/analysis_data_dictionary.tsv for field definitions and schema/bas
 
 ## Release boundaries and attribution
 
-Patient-level records, sample identifiers, molecular matrices, Hallmark gene-set files, operational logs, credentials and analyses with individual data remain local. Obtain the six input files directly from the documented providers. The test fixtures under schema contain aggregate project results and input hashes. Their use is independent of source-data reuse terms. Examples of safe and private paths appear above. Keep the run output and acquired input directories outside this repository.
+Patient-level records, sample identifiers, molecular matrices, Hallmark gene-set files, operational logs, credentials and analyses with individual data remain local. Obtain the six input files directly from the documented providers. The test fixtures under schema contain aggregate project results and input hashes. Use and redistribution of these materials remain subject to applicable data-use and licensing conditions. Examples of safe and private paths appear above. Keep the run output and acquired input directories outside this repository.
 
-The companion study credits Rueda et al. (10.1038/s41586-019-1007-8), Staaf et al. (10.1038/s41523-022-00465-3), the cBioPortal METABRIC resource, and MSigDB Hallmark (10.1016/j.cels.2015.12.004). See schema/baseline_sources.tsv for sources and the data dictionary for the cohort-specific time anchors. The license draft applies only to the original analysis software. Third-party data and gene sets remain subject to the terms of their providers. Repository links and the version DOI will be recorded after the actual release.
+The companion study credits Rueda et al. (10.1038/s41586-019-1007-8), Staaf et al. (10.1038/s41523-022-00465-3), the cBioPortal METABRIC resource, and MSigDB Hallmark (10.1016/j.cels.2015.12.004). See schema/baseline_sources.tsv for sources and the data dictionary for the cohort-specific time anchors. The MIT License applies only to the original analysis software. Third-party data and gene sets remain subject to the terms of their providers. Repository links and the version DOI will be recorded after the actual release.
