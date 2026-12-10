@@ -1,0 +1,36 @@
+# Track only the intended software distribution. Keep acquired inputs and
+# all local replay and audit outputs outside this checkout.
+/*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/run.py
+!/verify_inputs.py
+!/prepare_expression.py
+!/prepare_hallmark.py
+!/schema/
+!/scripts/
+/schema/*
+!/schema/analysis_data_dictionary.tsv
+!/schema/baseline_sources.tsv
+!/schema/expected_results.tsv
+!/schema/input_manifest.tsv
+!/schema/Table_1_aggregate.tsv
+/scripts/*
+!/scripts/clinical_aj.R
+!/scripts/clinical_cox.R
+!/scripts/clinical_tables.py
+!/scripts/efron_reference.py
+!/scripts/fetch_metabric_expression.py
+!/scripts/finalize_statistics.R
+!/scripts/independent_audit.py
+!/scripts/independent_gate_d_audit.py
+!/scripts/independent_molecular_audit.py
+!/scripts/metabric_aj.R
+!/scripts/metabric_models.R
+!/scripts/molecular_models.R
+!/scripts/prepare_clinical.py
+!/scripts/prepare_metabric.R
+!/scripts/publication_figures.R
