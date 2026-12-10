@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "BRCA-Grade-Distant-Recurrence"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Xu
+    given-names: Xiaozhang
+  - family-names: Wang
+    given-names: Xintong
+  - family-names: Wang
+    given-names: Zhipeng
+  - family-names: Ren
+    given-names: Yi
+keywords:
+  - breast cancer
+  - competing risks
+  - distant recurrence
+  - histological grade
+  - reproducibility
+

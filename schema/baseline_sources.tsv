@@ -1,0 +1,8 @@
+Input_or_step	Source_or_version	Evidence
+METABRIC S5/S6	Rueda et al. Nature 567:399–404	https://doi.org/10.1038/s41586-019-1007-8
+METABRIC original dictionary and methods	Supplementary Table 8 and Supplementary Methods	https://pmc.ncbi.nlm.nih.gov/articles/PMC6647838/
+SCAN-B workbook	Staaf et al. npj Breast Cancer 8:94; Supplementary Data Table 1	https://doi.org/10.1038/s41523-022-00465-3
+SCAN-B matrix archive	Dataset associated with Staaf; molecular SCAN-B not used	https://data.mendeley.com/datasets/yzxtxn4nmd/3
+METABRIC molecular matrix	brca_metabric_mrna, log2 HumanHT-12 v3; exact values fingerprinted separately	https://www.cbioportal.org/study/summary?id=brca_metabric
+Hallmark version	MSigDB Hallmark 2025.1.Hs, Entrez	https://www.gsea-msigdb.org/gsea/license_terms_list.jsp
+Workflow checkpoints	Gate D archived estimates retained and Gate E descriptive risk differences; current run checks all directly	schema/expected_results.tsv

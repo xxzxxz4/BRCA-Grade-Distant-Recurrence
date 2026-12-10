@@ -1,0 +1,11 @@
+Cohort	Source fields	Working fields	Operational definition
+METABRIC	METABRIC.ID; ER.Status; HT; Stage; Grade; Complete.Rec.History	patient; stage; grade; g3	Unique patient, clinical ER pos, TAM recorded, I-III, original grades 1-3, documented complete recurrence history; g3 equals grade 3
+METABRIC	TDR; DR; T; Death	follow; status	Source initial-disease time in days; DR wins a documented tie with death; otherwise pre-recurrence death code 2 and censoring code 0
+METABRIC	Age.At.Diagnosis; Size; Lymph.Nodes.Positive; CT	age; size_mm; nodes; chemoDoc; complete_main	Age per decade, diameter per 10 mm, positive node count, documented chemotherapy versus NO/NA or insufficient documentation
+METABRIC	Cohort; date variables; covariate availability	hospital; diagnosis/reference year; complete_main	Hospital and calendar fields are used for descriptive and sensitivity analyses. Main analysis excludes one missing diameter.
+SCAN-B	Follow.up.cohort; Patient; ReferenceSource; OpBiopsy.InvCa	patient; follow up; source inclusion	Rows flagged for original follow-up, unambiguous ID, registry diagnosis anchored, invasive at surgery.
+SCAN-B	ER; TreatGroup; NHG; pT; Size.mm; LN; Age band	grade; g3; ageBand; ageBand10; size10; lnPos; chemoEndo	ER Positive, Endo or ChemoEndo, grade 3 versus 1-2; size per 10 mm; LN binary; five-year age-band upper label centered at 65 per ten label units. pT does not reconstruct full stage.
+SCAN-B	DRFi_days; DRFi_event; OS_days; OS_event	follow; dr; aj_follow; aj_status	Primary Cox uses author DRFi follow-up. AJ uses common observable time. Death after DRFi censoring does not extend the recurrence window.
+Both	Locked times in days	start; stop; late; event; lateG3	Intervals (0, 1826.25] and (1826.25, 3652.5]. Later rows require follow-up beyond cutoff. Interaction g3 multiplied by late. Administrative cutoff 10 years.
+METABRIC RNA	Rueda S6; cBioPortal sample IDs and log2 Entrez data; MSigDB Hallmark v2025.1.Hs	program scores	Exact sample join. Gene presence 95%, retained set coverage 80%, scoring patient coverage 80%. Mean standardized expression, then score SD scaling.
+Both	Competing risks	aj_status / status; CIF	1 distant recurrence; 2 prior death; 0 censoring. Landmark risk conditional on alive, no distant recurrence and still observed after 1826.25 days.

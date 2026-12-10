@@ -1,0 +1,22 @@
+Characteristic	METABRIC	SCAN-B
+Primary model patients	786	3,315
+Diagnosis/reference year, range	1980–2005	2010–2018
+Age, years, median (IQR)	64.6 (57.0–71.9)	—
+Age band upper label, median (IQR)	—	65.0 (55.0–75.0)
+Tumor diameter, mm, median (IQR)	23.0 (18.0–30.0)	17.0 (13.0–24.0)
+Node-positive	447 (56.9%)	1,246 (37.6%)
+Histological grade 1	66 (8.4%)	565 (17.0%)
+Histological grade 2	367 (46.7%)	1,925 (58.1%)
+Histological grade 3	353 (44.9%)	825 (24.9%)
+Stage I	194 (24.7%)	—
+Stage II	531 (67.6%)	—
+Stage III	61 (7.8%)	—
+Tamoxifen recorded	786 (100.0%)	—
+Chemotherapy regimen documented	68 (8.7%)	—
+Chemotherapy NO/NA	718 (91.3%)	—
+Endo	—	2,262 (68.2%)
+ChemoEndo	—	1,053 (31.8%)
+Distant recurrences, 0–5 years	95	152
+Distant recurrences, 5–10 years	63	54
+At risk beyond year 5, primary analysis	609	2479
+At risk beyond year 10, before administrative truncation	394	193

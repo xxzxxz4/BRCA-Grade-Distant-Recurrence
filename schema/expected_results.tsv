@@ -1,0 +1,402 @@
+Mode	Output	Row_match	Column	Expected	Tolerance
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	HR	2.52696655397484	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	CI_low	1.63078519463053	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	CI_high	3.91563523260596	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Early HR""}"	P_two_sided	3.34472885531311e-05	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	HR	0.903439822300613	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	CI_low	0.546264556435112	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	CI_high	1.49415425713331	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late HR""}"	P_two_sided	0.692404114926584	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	HR	0.357519501348181	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	CI_low	0.183834732284255	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	CI_high	0.695299480440995	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Treatment-adjusted primary (Pilot Plus)"",""Contrast"":""Late/Early HR ratio""}"	P_two_sided	0.00243899312621729	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	HR	2.66713987274735	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	CI_low	1.72514835203654	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	CI_high	4.12349181008178	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	P_two_sided	1.01924493795855e-05	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	HR	0.95799440751992	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	CI_low	0.579772678574308	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	CI_high	1.58295366228062	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	P_two_sided	0.866993694190914	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	N	786	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Late_N	609	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Early_DR	95	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Late_DR	63	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	HR	0.3591841647709	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	CI_low	0.184945224379186	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	CI_high	0.697575537055545	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""METABRIC"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	P_two_sided	0.00249967341714646	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	HR	3.20060268051142	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	CI_low	2.28997551756998	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	CI_high	4.47334805106006	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Early HR""}"	P_two_sided	9.73389135134676e-12	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	HR	0.987370009920489	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	CI_low	0.538859883887581	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	CI_high	1.80918930067129	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late HR""}"	P_two_sided	0.96718687250094	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	HR	0.308495026868726	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	CI_low	0.156889614689197	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	CI_high	0.606599626057271	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Treatment-adjusted primary"",""Contrast"":""Late/Early HR ratio""}"	P_two_sided	0.000652105877568936	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	HR	3.41280593270119	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	CI_low	2.47789025749547	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	CI_high	4.70046819024701	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Early HR""}"	P_two_sided	5.66840883894325e-14	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	HR	1.05802141087005	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	CI_low	0.582796620516276	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	CI_high	1.92075462769123	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late HR""}"	P_two_sided	0.852933973510113	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	N	3315	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Late_N	2479	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Early_DR	152	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	Late_DR	54	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	HR	0.310015111240925	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	CI_low	0.157664716146389	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	CI_high	0.609580707382159	5e-8
+clinical	results/gate_d/HARMONIZED_CROSS_COHORT_RESULTS.tsv	"{""Cohort"":""SCAN-B"",""Model"":""Common-covariate bridge"",""Contrast"":""Late/Early HR ratio""}"	P_two_sided	0.000686840039085605	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CIF	0.123036316962732	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CI_low	0.101029988581565	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CI_high	0.146235174096397	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	DR	95	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	Competing_death	54	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	N_risk_strictly_after	610	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CIF	0.212610570857099	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CI_low	0.184701387191837	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CI_high	0.242204307736014	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	DR	158	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	Competing_death	129	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	N_risk_strictly_after	395	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CIF	0.0702693536724069	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CI_low	0.0470277562477886	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CI_high	0.0955383091127568	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	DR	30	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	Competing_death	28	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	N_risk_strictly_after	361	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CIF	0.168042059309243	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_low	0.132335058907745	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_high	0.203838805763976	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	DR	67	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	Competing_death	72	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	N_risk_strictly_after	222	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CIF	0.188594630703471	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CI_low	0.148506421801265	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CI_high	0.230314267973972	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	DR	65	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	Competing_death	26	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	N_risk_strictly_after	249	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CIF	0.268194644928548	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CI_low	0.224657847101251	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CI_high	0.316763052188751	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	DR	91	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	Competing_death	57	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	N_risk_strictly_after	173	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CIF	0.111003092916643	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CI_low	0.0855369629794307	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CI_high	0.138579150671321	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	DR	63	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	Competing_death	75	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	N_risk_strictly_after	395	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CIF	0.113125775124044	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_low	0.0794375337131541	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_high	0.149236403354527	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	DR	37	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	Competing_death	44	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	N_risk_strictly_after	222	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CIF	0.108194611780429	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CI_low	0.0706395838525488	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CI_high	0.149153106524053	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	DR	26	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	Competing_death	31	5e-8
+clinical	results/pilot_plus/COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	N_risk_strictly_after	173	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CIF	0.0503654382276046	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CI_low	0.0424488582004954	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	CI_high	0.0584296403048775	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	DR	152	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	Competing_death	85	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""5""}"	N_risk_strictly_after	2474	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CIF	0.0951211978521496	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CI_low	0.0809438434996719	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	CI_high	0.109892216815012	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	DR	206	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	Competing_death	161	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Overall"",""Years"":""10""}"	N_risk_strictly_after	191	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CIF	0.0312421724291433	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CI_low	0.0242118963095134	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	CI_high	0.0385510194607729	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	DR	71	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	Competing_death	60	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""5""}"	N_risk_strictly_after	1918	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CIF	0.0745013419974572	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_low	0.0586671353479882	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_high	0.0913036393484596	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	DR	110	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	Competing_death	116	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grades 1-2"",""Years"":""10""}"	N_risk_strictly_after	144	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CIF	0.109871505835112	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CI_low	0.0878671774271738	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	CI_high	0.133149600054489	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	DR	81	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	Competing_death	25	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""5""}"	N_risk_strictly_after	556	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CIF	0.158950749893444	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CI_low	0.124130764161237	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	CI_high	0.196507173291926	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	DR	96	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	Competing_death	45	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""From diagnosis"",""Group"":""Grade 3"",""Years"":""10""}"	N_risk_strictly_after	47	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CIF	0.0485827919734933	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CI_low	0.0353376993280334	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	CI_high	0.0638201646972829	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	DR	54	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	Competing_death	76	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Overall"",""Years"":""10""}"	N_risk_strictly_after	191	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CIF	0.0459098643141824	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_low	0.0315034762327628	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	CI_high	0.0618357356834285	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	DR	39	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	Competing_death	56	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grades 1-2"",""Years"":""10""}"	N_risk_strictly_after	144	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CIF	0.0573545735226077	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CI_low	0.0279948200458959	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	CI_high	0.091877311626572	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	DR	15	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	Competing_death	20	5e-8
+clinical	results/gate_d/SCANB_COMPETING_RISK_RESULTS.tsv	"{""Scope"":""Conditional at 5 years"",""Group"":""Grade 3"",""Years"":""10""}"	N_risk_strictly_after	47	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""5""}"	Risk_difference	0.118325277031064	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""5""}"	CI_low	0.0738263499434958	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""5""}"	CI_high	0.166445784198063	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""10""}"	Risk_difference	0.100152585619305	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""10""}"	CI_low	0.0440128387819685	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""From diagnosis"",""Years"":""10""}"	CI_high	0.158502695220697	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	Risk_difference	-0.004931163343615	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	CI_low	-0.059053347404878	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""METABRIC"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	CI_high	0.0490926555478999	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""5""}"	Risk_difference	0.0786293334059687	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""5""}"	CI_low	0.0550347643075898	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""5""}"	CI_high	0.103119514398316	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""10""}"	Risk_difference	0.0844494078959868	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""10""}"	CI_low	0.0461339936067961	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""From diagnosis"",""Years"":""10""}"	CI_high	0.124803329713318	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	Risk_difference	0.0114447092084253	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	CI_low	-0.0228464340143011	5e-8
+clinical	results/gate_g/tables/CIF_ABSOLUTE_RISK_DIFFERENCES.tsv	"{""Cohort"":""SCAN-B"",""Scope"":""Conditional at 5 years"",""Years"":""10""}"	CI_high	0.0484447183272554	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	Log_estimate	0.282987428532474	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	P	0.0216008447221983	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	Bootstrap_log_low	0.0593156003750742	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program early HR""}"	Bootstrap_log_high	0.487471718606738	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	Log_estimate	0.0222659442095139	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	P	0.888665698971639	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	Bootstrap_log_low	-0.254658395575026	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late HR""}"	Bootstrap_log_high	0.287303068104687	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	Log_estimate	-0.260721484322961	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	P	0.193874103753638	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_low	-0.578889525689308	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_high	0.054619491808879	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	Log_estimate	-0.993394386027527	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_low	-1.91217692816901	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_high	-0.212181258829235	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	Log_estimate	-0.805122649009187	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_low	-1.79328555650849	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_high	0.0204777597299669	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	Log_estimate	0.188271737018341	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_low	-0.0396893692639717	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_E2F_TARGETS"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_high	0.407901846955062	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	Log_estimate	0.402485153109357	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	P	0.00150145685998578	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	Bootstrap_log_low	0.18057793192946	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program early HR""}"	Bootstrap_log_high	0.634423215874128	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	Log_estimate	0.0551975508840818	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	P	0.736346009322898	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	Bootstrap_log_low	-0.216372687934883	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late HR""}"	Bootstrap_log_high	0.304660335367657	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	Log_estimate	-0.347287602225276	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	P	0.0920408000883972	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	BH_secondary_interaction	0.0920408000883972	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_low	-0.699480405718972	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_high	-0.0358164592506534	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	Log_estimate	-0.993394386027527	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_low	-1.85884888828177	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_high	-0.247324449020472	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	Log_estimate	-0.743749009914842	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_low	-1.6628249826379	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_high	0.0537524698667939	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	Log_estimate	0.249645376112685	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_low	0.013650099563279	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_high	0.504733223832162	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	Log_estimate	-0.374512849673626	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	P	0.00147009705871085	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	Bootstrap_log_low	-0.61859157516143	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program early HR""}"	Bootstrap_log_high	-0.1339071467238	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	Log_estimate	0.0466023941694841	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	P	0.768918688786514	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	Bootstrap_log_low	-0.257576886241555	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late HR""}"	Bootstrap_log_high	0.374207848542901	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	Log_estimate	0.42111524384311	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	P	0.0326276613445525	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	BH_secondary_interaction	0.0920408000883972	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_low	0.0408579741228788	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_high	0.835159632616259	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	Log_estimate	-0.993394386027527	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_low	-1.84974169865422	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_high	-0.245294190419203	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	Log_estimate	-0.870235698260875	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_low	-1.71723602456859	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_high	-0.126637788105608	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	Log_estimate	0.123158687766653	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_low	-0.0163153298187891	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_high	0.310713803484861	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	Log_estimate	-0.259994507929058	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	P	0.0347307899218051	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	Bootstrap_log_low	-0.477012982416012	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program early HR""}"	Bootstrap_log_high	-0.0322660771269907	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	Log_estimate	0.0931757732967664	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	P	0.543452278609888	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	Bootstrap_log_low	-0.22202818434319	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late HR""}"	Bootstrap_log_high	0.415157608475299	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	Log_estimate	0.353170281225825	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	P	0.0710106940345413	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	BH_secondary_interaction	0.0920408000883972	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_low	-0.0162039882732525	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Program late/early HR ratio""}"	Bootstrap_log_high	0.726267139686016	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	Log_estimate	-0.993394386027527	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_low	-1.85684246526178	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, clinical model""}"	Bootstrap_log_high	-0.222482350612375	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	Log_estimate	-0.970562810175883	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_low	-1.83671157549977	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Grade late/early ratio, extended model""}"	Bootstrap_log_high	-0.193396798921351	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	N	561	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	Log_estimate	0.0228315758516443	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_low	-0.073084602973833	5e-8
+full	results/gate_d/MOLECULAR_DISCOVERY_RESULTS.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE"",""Estimand"":""Change in grade interaction, log scale""}"	Bootstrap_log_high	0.145552989259403	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_E2F_TARGETS""}"	Used_genes	199	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_E2F_TARGETS""}"	Analytic_N	561	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_E2F_TARGETS""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_E2F_TARGETS""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_E2F_TARGETS""}"	Late_N	431	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT""}"	Used_genes	200	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT""}"	Analytic_N	561	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_G2M_CHECKPOINT""}"	Late_N	431	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY""}"	Used_genes	196	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY""}"	Analytic_N	561	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_EARLY""}"	Late_N	431	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE""}"	Used_genes	198	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE""}"	Analytic_N	561	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE""}"	Early_DR	71	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE""}"	Late_DR	43	5e-8
+full	results/gate_d/MOLECULAR_DATA_QC.tsv	"{""Program"":""HALLMARK_ESTROGEN_RESPONSE_LATE""}"	Late_N	431	5e-8
