@@ -1,0 +1,23 @@
+{
+  "title": "BRCA Grade Distant Recurrence",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "license": "mit",
+  "description": "Analysis and figure-replay software for the BRCA Grade and Distant Recurrence study. The release contains original code and documentation. Authorized frozen aggregate inputs are required separately to redraw the study figures. Patient-level statistical reproduction was not independently verified for v2.0.0.",
+  "creators": [
+    {
+      "name": "Xu, Xiaozhang",
+      "orcid": "0000-0001-6756-8483"
+    },
+    {
+      "name": "Wang, Xintong"
+    },
+    {
+      "name": "Wang, Zhipeng"
+    },
+    {
+      "name": "Ren, Yi",
+      "orcid": "0009-0001-6344-7868"
+    }
+  ]
+}

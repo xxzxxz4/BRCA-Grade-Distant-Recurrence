@@ -1,21 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it using this metadata."
-title: "BRCA-Grade-Distant-Recurrence"
+message: "Please cite this software if you use it."
+title: "BRCA Grade Distant Recurrence"
 type: software
-version: "1.0.0"
+version: "2.0.0"
+license: MIT
+abstract: "Analysis and figure-replay software for the BRCA Grade and Distant Recurrence study. The release contains original code and documentation. Authorized frozen aggregate inputs are required separately to redraw the study figures. Patient-level statistical reproduction was not independently verified for v2.0.0."
 authors:
-  - family-names: Xu
-    given-names: Xiaozhang
-  - family-names: Wang
-    given-names: Xintong
-  - family-names: Wang
-    given-names: Zhipeng
-  - family-names: Ren
-    given-names: Yi
-keywords:
-  - breast cancer
-  - competing risks
-  - distant recurrence
-  - histological grade
-  - reproducibility
-
+  - family-names: "Xu"
+    given-names: "Xiaozhang"
+    orcid: "https://orcid.org/0000-0001-6756-8483"
+  - family-names: "Wang"
+    given-names: "Xintong"
+  - family-names: "Wang"
+    given-names: "Zhipeng"
+  - family-names: "Ren"
+    given-names: "Yi"
+    orcid: "https://orcid.org/0009-0001-6344-7868"

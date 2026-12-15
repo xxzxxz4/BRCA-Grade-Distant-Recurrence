@@ -1,0 +1,13 @@
+font: Arial
+fallback: Liberation Sans
+width_mm: 180
+text_pt: 8.25
+panel_title_pt: 9.3
+line_pt: 1.25
+grade_1_2: "#355C7D"
+grade_3: "#C65D36"
+molecular_adjusted: "#007F86"
+clinical: "#8795A5"
+text: "#263238"
+auxiliary: "#E8EDF2"
+background: "#FFFFFF"
